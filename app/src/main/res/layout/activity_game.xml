@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#4CAF50">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Панель информации -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:id="@+id/tvCurrentBarrel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Текущий: -"
+                android:textSize="24sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/tvBarrelCount"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="0/90"
+                android:textSize="20sp"
+                android:textColor="#FFFFFF"
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+        <!-- Текущий бочонок -->
+        <TextView
+            android:id="@+id/tvBarrelNumber"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:text="?"
+            android:textSize="48sp"
+            android:textColor="#FFEB3B"
+            android:gravity="center"
+            android:background="#2196F3"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Кнопки управления -->
+        <Button
+            android:id="@+id/btnNextBarrel"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Достать бочонок"
+            android:textSize="20sp"
+            android:background="#FF5722"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnAutoMark"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Автоматически отметить"
+            android:textSize="18sp"
+            android:background="#9C27B0"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Билет -->
+        <TextView
+            android:id="@+id/tvTicket"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Билет"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="#388E3C"
+            android:padding="10dp"
+            android:layout_marginBottom="20dp"
+            android:typeface="monospace"/>
+
+        <!-- Выпавшие номера -->
+        <TextView
+            android:id="@+id/tvDrawnNumbers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Выпавшие номера:"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:background="#1976D2"
+            android:padding="10dp"
+            android:layout_marginBottom="20dp"
+            android:maxLines="10"
+            android:scrollbars="vertical"/>
+
+        <!-- Кнопки действий -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/btnMarkNumber"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="Отметить"
+                android:textSize="18sp"
+                android:background="#2196F3"
+                android:textColor="#FFFFFF"
+                android:layout_marginRight="10dp"/>
+
+            <Button
+                android:id="@+id/btnCheckWin"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="Проверить"
+                android:textSize="18sp"
+                android:background="#FF9800"
+                android:textColor="#FFFFFF"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSaveExit"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Сохранить и выйти"
+            android:textSize="18sp"
+            android:background="#607D8B"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+</ScrollView>
